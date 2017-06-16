@@ -22,6 +22,7 @@ Worker generate primitive actions in high time-resolution(every frame)
 (2) in non-markovian enviroments require memory
 
 Manager sets goals in a latent state space which is learned by itself
+
 Workers is motivated to follow the goals by an intrinsic reward
 No gradient is propagated back between M & W
 
